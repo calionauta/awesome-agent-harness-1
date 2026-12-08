@@ -33,3 +33,6 @@ reports/verification/*.local.md
 *.sh
 *.py
 !scripts/*.py
+!.engram/
+.engram/*
+!.engram/config.json
